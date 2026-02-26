@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medine Temizlik | İstanbul</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f4f6f9;color:#333}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 50px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,0.05)}
+.logo{font-size:24px;font-weight:700;color:#1e73be}
+nav a{margin:0 15px;text-decoration:none;color:#333;font-weight:500}
+.hero{background:linear-gradient(to right,rgba(30,115,190,0.9),rgba(30,115,190,0.6)),url('https://images.unsplash.com/photo-1581578731548-c64695cc6952') center/cover;height:500px;display:flex;align-items:center;padding:50px;color:#fff}
+.hero-content{max-width:600px}
+.hero h1{font-size:42px;margin-bottom:20px}
+.hero p{margin-bottom:25px;font-size:18px}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;text-decoration:none;color:#fff;margin-right:10px;font-weight:600}
+.btn-call{background:#0d6efd}
+.btn-wa{background:#25D366}
+.services{padding:70px 50px;text-align:center}
+.services h2{font-size:32px;margin-bottom:10px;color:#1e73be}
+.service-boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;margin-top:40px}
+.box{background:#fff;padding:30px;border-radius:15px;box-shadow:0 5px 20px rgba(0,0,0,0.05)}
+.box h3{margin:15px 0;color:#1e73be}
+.contact{background:linear-gradient(to right,#1e73be,#0d6efd);color:#fff;padding:60px 50px;text-align:center}
+.contact h2{margin-bottom:20px}
+footer{text-align:center;padding:20px;background:#fff;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Medine Temizlik</div>
+<nav>
+<a href="#">Anasayfa</a>
+<a href="#">Hizmetler</a>
+<a href="#">Hakkımızda</a>
+<a href="#">İletişim</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Ev ve Ofis Temizliğinde Güvenilir Hizmet</h1>
+<p>Profesyonel temizlik hizmetleri İstanbul'da</p>
+<a href="tel:05421769770" class="btn btn-call">📞 0542 176 9770</a>
+<a href="https://wa.me/905421769770" class="btn btn-wa">WhatsApp İletişim</a>
+</div>
+</section>
+
+<section class="services">
+<h2>Hizmetlerimiz</h2>
+<p>Profesyonel Temizlik Çözümlerimiz</p>
+<div class="service-boxes">
+<div class="box">
+<h3>Ev Temizliği</h3>
+<p>Evleriniz için detaylı ve güvenilir temizlik.</p>
+</div>
+<div class="box">
+<h3>Ofis Temizliği</h3>
+<p>Ofis ve iş yerlerinize profesyonel temizlik.</p>
+</div>
+<div class="box">
+<h3>Halı & Perde</h3>
+<p>Halı ve perdelerde derinlemesine temizlik.</p>
+</div>
+<div class="box">
+<h3>İnşaat Sonrası</h3>
+<p>İnşaat sonrası detaylı temizlik hizmeti.</p>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2>Bize Ulaşın</h2>
+<p>Telefon: 0542 176 9770</p>
+<p>Adres: 4. Levent Çeliktepe, İstanbul</p>
+<br>
+<a href="https://wa.me/905421769770" class="btn btn-wa">WhatsApp ile Mesaj Gönder</a>
+</section>
+
+<footer>
+© 2026 Medine Temizlik - Tüm Hakları Saklıdır
+</footer>
+
+</body>
+</html>
